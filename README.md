@@ -230,7 +230,7 @@ hsm-emulator/
 ## Roadmap:
 
 Each milestone ends  with a proof from a real external tool. No feature is "done" until `pkcs11-tool` or OpenSSL exercises it.
-     
+         
 | Milestone | Scope | Proof |
 |-----------|-------|-------|
 | **M0** ✅ | Scaffold + hand-written ABI + loadable `.so` | `pkcs11-tool -L/-M`, `objdump -T` |
