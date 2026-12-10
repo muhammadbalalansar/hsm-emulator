@@ -182,7 +182,7 @@ Or with Docker directly
 docker build -t angelamos-hsm:latest .
 docker run --rm angelamos-hsm:latest
 ```
-
+      
 A multi-stage build compiles the module in ReleaseSafe in a `debian-slim` builder, then ships only the `.so` plus `opensc` and `libssl3` in a roughly 96 MB runtime image. The demo exits non-zero if any signature fails to verify.
 
 ## Project Structure
