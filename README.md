@@ -171,7 +171,7 @@ The smoke harness in `examples/smoke.zig` is not a unit test. It `dlopen`s the *
 ## Run in Docker:
 
 No Zig or OpenSC on the host? The container builds the module and drives it end to end through `pkcs11-tool`: token init, RSA and EC keygen and signing, AES-CBC round-trip, all inside the image.
-
+     
 ```bash
 just docker-demo        # build the image, then run the full pkcs11-tool demo
 ```
